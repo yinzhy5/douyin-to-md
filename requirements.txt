@@ -1,0 +1,9 @@
+faster-whisper>=1.0
+f2>=0.0.1.7
+yt-dlp
+httpx
+av
+imageio-ffmpeg
+# Optional GPU acceleration (NVIDIA, CUDA 12). A known-good combo for ctranslate2 4.x:
+#   nvidia-cublas-cu12==12.4.5.8
+#   nvidia-cudnn-cu12==9.1.0.70

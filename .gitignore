@@ -1,0 +1,18 @@
+# NEVER commit cookies — they grant access to your Douyin account
+*cookie*.txt
+*cookies*.txt
+*.cookies
+
+# temp / outputs / models
+_tmp/
+knowledge/
+*.mp3
+*.m4a
+*.wav
+*.mp4
+*.srt
+models/
+*.bin
+
+__pycache__/
+*.pyc
